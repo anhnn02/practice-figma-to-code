@@ -1,0 +1,42 @@
+- id: typograph-text-text-3287
+  name: Text
+  type: text
+  properties:
+    text: Action
+    fontFamily: Plus Jakarta Sans
+    fontSize: 17
+    fontWeight: 600
+    lineHeight:
+      unit: PIXELS
+      value: 24
+    letterSpacing:
+      unit: PERCENT
+      value: 0
+- id: typograph-text-text-8993
+  name: Text
+  type: text
+  properties:
+    text: Action
+    fontFamily: Plus Jakarta Sans
+    fontSize: 17
+    fontWeight: 600
+    lineHeight:
+      unit: PIXELS
+      value: 24
+    letterSpacing:
+      unit: PERCENT
+      value: 0
+- id: typograph-text-text-1450
+  name: Text
+  type: text
+  properties:
+    text: Action
+    fontFamily: Plus Jakarta Sans
+    fontSize: 15
+    fontWeight: 500
+    lineHeight:
+      unit: PIXELS
+      value: 20
+    letterSpacing:
+      unit: PERCENT
+      value: 0

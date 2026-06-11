@@ -1,0 +1,324 @@
+- id: fill-buttons-3287
+  name: Buttons
+  type: fill
+  properties:
+    type: SOLID
+    color: '#f6e1ff'
+    opacity: 1
+    blendMode: NORMAL
+- id: fill-type-link-color-state-default-icon-only-false-3287
+  name: Type=Link color, State=Default, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+- id: fill-type-link-color-state-loading-icon-only-false-8993
+  name: Type=Link color, State=Loading, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+- id: fill-text-3287
+  name: Text
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Text/text-error
+  variableCollectionName: 1. Color modes
+- id: fill-text-8993
+  name: Text
+  type: fill
+  properties:
+    type: SOLID
+    color: '#363f72'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Text/text-secondary
+  variableCollectionName: 1. Color modes
+- id: fill-text-1450
+  name: Text
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Text/text-error
+  variableCollectionName: 1. Color modes
+- id: fill-icon-I346
+  name: Icon
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-error
+  variableCollectionName: 1. Color modes
+- id: fill-icon-I347
+  name: Icon
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-error
+  variableCollectionName: 1. Color modes
+- id: fill-icon-I145
+  name: Icon
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-error
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-default-icon-only-true-3287
+  name: Type=Primary, State=Default, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#293056'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-default-icon-only-true-3287
+  name: Type=Secondary, State=Default, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#2f61f3'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-secondary-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-default-icon-only-true-3287
+  name: Type=Tertiary, State=Default, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-disabled-icon-only-true-3287
+  name: Type=Primary, State=Disabled, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#eaecf5'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-disabled
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-disabled-icon-only-true-3287
+  name: Type=Secondary, State=Disabled, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#eaecf5'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-disabled
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-disabled-icon-only-true-3287
+  name: Type=Tertiary, State=Disabled, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-loading-icon-only-true-8993
+  name: Type=Primary, State=Loading, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#717bbc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-quaternary
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-loading-icon-only-true-8993
+  name: Type=Secondary, State=Loading, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#f8f9fc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary_hover
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-loading-icon-only-true-8993
+  name: Type=Tertiary, State=Loading, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#f8f9fc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary_hover
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-destructive-icon-only-true-3287
+  name: Type=Primary, State=Destructive, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-error-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-destructive-icon-only-true-3287
+  name: Type=Secondary, State=Destructive, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#fef3f2'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-error
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-destructive-icon-only-true-3287
+  name: Type=Tertiary, State=Destructive, Icon only=True
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-default-icon-only-false-3287
+  name: Type=Primary, State=Default, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#293056'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-default-icon-only-false-3287
+  name: Type=Secondary, State=Default, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#2f61f3'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-secondary-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-default-icon-only-false-3287
+  name: Type=Tertiary, State=Default, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-disabled-icon-only-false-3287
+  name: Type=Primary, State=Disabled, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#eaecf5'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-disabled
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-disabled-icon-only-false-3287
+  name: Type=Secondary, State=Disabled, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#eaecf5'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-disabled
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-disabled-icon-only-false-3287
+  name: Type=Tertiary, State=Disabled, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-loading-icon-only-false-8993
+  name: Type=Primary, State=Loading, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#717bbc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-quaternary
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-loading-icon-only-false-8993
+  name: Type=Secondary, State=Loading, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#f8f9fc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary_hover
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-loading-icon-only-false-8993
+  name: Type=Tertiary, State=Loading, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#f8f9fc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary_hover
+  variableCollectionName: 1. Color modes
+- id: fill-type-primary-state-destructive-icon-only-false-3287
+  name: Type=Primary, State=Destructive, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#d92d20'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-error-solid
+  variableCollectionName: 1. Color modes
+- id: fill-type-secondary-state-destructive-icon-only-false-3287
+  name: Type=Secondary, State=Destructive, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#fef3f2'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-error
+  variableCollectionName: 1. Color modes
+- id: fill-type-tertiary-state-destructive-icon-only-false-3287
+  name: Type=Tertiary, State=Destructive, Icon only=False
+  type: fill
+  properties:
+    type: SOLID
+    color: '#ffffff'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Background/bg-primary
+  variableCollectionName: 1. Color modes

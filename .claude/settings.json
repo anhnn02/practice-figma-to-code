@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vue-tsc *)",
+      "Bash(echo \"EXIT_CODE: $?\")",
+      "Bash(npm run *)",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=4096\" npx vite build)",
+      "Bash(curl -s \"http://localhost:5173/\")",
+      "Bash(curl -s \"http://localhost:5173/showcase/button\")",
+      "Bash(curl -s \"http://localhost:5173/src/views/Home.vue\")",
+      "Bash(curl -s \"http://localhost:5173/src/views/ButtonShowcase.vue\")",
+      "Bash(grep -oE \"@media \\\\\\(width >=64rem\\\\\\)\\\\{[^}]{0,200}\" \"d:/VISUAL_CODE/figma-to-code/dist/assets/index-3Ta208Pu.css\")",
+      "Bash(netstat -ano)",
+      "Bash(tasklist)",
+      "Bash(taskkill /F /PID 19004)",
+      "Bash(cmd.exe /c \"taskkill /F /PID 19004\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 19004 -Force\")",
+      "Bash(curl -s \"http://localhost:5173/src/assets/css/index.css\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

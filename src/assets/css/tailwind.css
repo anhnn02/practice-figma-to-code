@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "./variables.css"; /* Đường dẫn tới file variables của bạn */
+
+@theme {
+  /* 1. MÀU CHỦ ĐẠO (Tự động map Brand thành Primary cho Tailwind) */
+  --color-primary: var(--colors-utility-brand-500);
+  --color-primary-hover: var(--colors-utility-brand-600);
+
+  /* 2. MÀU TRẠNG THÁI (Semantic) */
+  --color-success: var(--colors-utility-success-500);
+  --color-error: var(--colors-utility-error-500);
+  --color-warning: var(--colors-utility-warning-500);
+
+  /* 3. MÀU NỀN VÀ MÀU CHỮ (Cốt lõi cho các Component) */
+  --color-bg-primary: var(--colors-bg-primary);
+  --color-bg-secondary: var(--colors-bg-secondary);
+  --color-bg-tertiary: var(--colors-bg-tertiary);
+  --color-bg-disabled: var(--colors-bg-disabled);
+  --color-bg-disabled-subtle: var(--colors-bg-disabled-subtle);
+  --color-bg-primary-solid: var(--colors-bg-primary-solid);
+  --color-bg-secondary-solid: var(--colors-bg-secondary-solid);
+  --color-bg-brand-primary: var(--colors-bg-brand-primary);
+  --color-bg-brand-primary-subtle: var(--colors-bg-brand-primary-subtle);
+  --color-bg-brand-secondary: var(--colors-bg-brand-secondary);
+  --color-bg-brand-solid: var(--colors-bg-brand-solid);
+  --color-bg-brand-section: var(--colors-bg-brand-section);
+  --color-bg-error: var(--colors-bg-error);
+  --color-bg-error-solid: var(--colors-utility-error-600);
+  --color-bg-success: var(--colors-bg-success);
+  --color-bg-warning: var(--colors-bg-warning);
+  --color-bg-quaternary: var(--colors-bg-quaternary);
+
+  --color-text-primary: var(--colors-text-primary);
+  --color-text-secondary: var(--colors-text-secondary);
+  --color-text-tertiary: var(--colors-text-tertiary);
+  --color-text-quaternary: var(--colors-text-quaternary);
+  --color-text-disabled: var(--colors-text-disabled);
+  --color-text-placeholder: var(--colors-text-placeholder);
+  --color-text-error: var(--colors-text-error);
+  --color-text-success: var(--colors-text-success);
+  --color-text-warning: var(--colors-text-warning);
+  --color-text-white: var(--colors-text-white);
+  --color-text-white-subtle: var(--colors-text-white-subtle);
+  --color-text-brand-primary: var(--colors-text-brand-primary);
+  --color-text-brand-secondary: var(--colors-text-brand-secondary);
+  --color-text-brand-tertiary: var(--colors-text-brand-tertiary);
+  --color-text-brand-quaternary: var(--colors-text-brand-quaternary);
+  --color-text-primary-on-brand: var(--colors-text-primary-on-brand);
+  --color-text-secondary-on-brand: var(--colors-text-secondary-on-brand);
+  --color-text-tertiary-on-brand: var(--colors-text-tertiary-on-brand);
+  --color-text-quaternary-on-brand: var(--colors-text-quaternary-on-brand);
+
+  --color-fg-primary: var(--colors-fg-primary);
+  --color-fg-secondary: var(--colors-fg-secondary);
+  --color-fg-tertiary: var(--colors-fg-tertiary);
+  --color-fg-quaternary: var(--colors-fg-quaternary);
+  --color-fg-disabled: var(--colors-fg-disabled);
+  --color-fg-error: var(--colors-fg-error);
+  --color-fg-success: var(--colors-fg-success);
+  --color-fg-warning: var(--colors-fg-warning);
+  --color-fg-white: var(--colors-fg-white);
+  --color-fg-brand-primary: var(--colors-fg-brand-primary);
+  --color-fg-brand-secondary: var(--colors-fg-brand-secondary);
+
+  --color-border-primary: var(--colors-border-primary);
+  --color-border-secondary: var(--colors-border-secondary);
+  --color-border-tertiary: var(--colors-border-tertiary);
+  --color-border-disabled: var(--colors-border-disabled);
+  --color-border-disabled-subtle: var(--colors-border-disabled-subtle);
+  --color-border-error: var(--colors-border-error);
+  --color-border-brand: var(--colors-border-brand);
+
+  --color-button-primary-icon: var(--colors-button-primary-icon);
+  --color-button-primary-icon-hover: var(--colors-button-primary-icon-hover);
+  --color-button-destructive-primary-icon: var(--colors-button-destructive-primary-icon);
+  --color-button-destructive-primary-icon-hover: var(--colors-button-destructive-primary-icon-hover);
+
+  --color-icon-fg-brand: var(--colors-icon-fg-brand);
+  --color-icon-fg-brand-on-brand: var(--colors-icon-fg-brand-on-brand);
+
+  /* 4. KHOẢNG CÁCH (Lấy từ Spacing/Mode 1)
+     Lưu ý: KHÔNG đặt --spacing-* ở đây vì Tailwind v4 dùng namespace `--spacing`
+     làm base unit (mặc định 0.25rem). Đặt `--spacing-sm` sẽ ghi đè utility `h-9`,
+     `w-5`, `p-sm` v.v. Thay vào đó tôi tạo spacing tokens với prefix `s-` để không
+     xung đột với default scale. */
+  --spacing-px-xxs: calc(var(--spacing-spacing-xxs) * 1px);
+  --spacing-px-xs: calc(var(--spacing-spacing-xs) * 1px);
+  --spacing-px-sm: calc(var(--spacing-spacing-sm) * 1px);
+  --spacing-px-md: calc(var(--spacing-spacing-md) * 1px);
+  --spacing-px-lg: calc(var(--spacing-spacing-lg) * 1px);
+  --spacing-px-xl: calc(var(--spacing-spacing-xl) * 1px);
+  --spacing-px-2xl: calc(var(--spacing-spacing-2xl) * 1px);
+  --spacing-px-3xl: calc(var(--spacing-spacing-3xl) * 1px);
+  --spacing-px-4xl: calc(var(--spacing-spacing-4xl) * 1px);
+  --spacing-px-5xl: calc(var(--spacing-spacing-5xl) * 1px);
+
+  /* 5. BO GÓC (Lấy từ Radius/Mode 1) */
+  --radius-none: calc(var(--radius-radius-none) * 1px);
+  --radius-xxs: calc(var(--radius-radius-xxs) * 1px);
+  --radius-xs: calc(var(--radius-radius-xs) * 1px);
+  --radius-sm: calc(var(--radius-radius-sm) * 1px);
+  --radius-md: calc(var(--radius-radius-md) * 1px);
+  --radius-lg: calc(var(--radius-radius-lg) * 1px);
+  --radius-xl: calc(var(--radius-radius-xl) * 1px);
+  --radius-2xl: calc(var(--radius-radius-2xl) * 1px);
+  --radius-3xl: calc(var(--radius-radius-3xl) * 1px);
+  --radius-4xl: calc(var(--radius-radius-4xl) * 1px);
+  --radius-full: calc(var(--radius-radius-full) * 1px);
+
+  /* 6. FONT FAMILIES (Typography) */
+  --font-body: var(--typography-font-family-body);
+  --font-display: var(--typography-font-family-display);
+  --font-number: var(--typography-font-family-number);
+
+  /* 7. FONT SIZE + LINE-HEIGHT semantic scale */
+  --text-tiny: calc(var(--typography-font-size-11) * 1px);
+  --text-tiny--line-height: calc(var(--typography-line-height-16) * 1px);
+  --text-caption: calc(var(--typography-font-size-13) * 1px);
+  --text-caption--line-height: calc(var(--typography-line-height-20) * 1px);
+  --text-body-small: calc(var(--typography-font-size-15) * 1px);
+  --text-body-small--line-height: calc(var(--typography-line-height-20) * 1px);
+  --text-body: calc(var(--typography-font-size-17) * 1px);
+  --text-body--line-height: calc(var(--typography-line-height-24) * 1px);
+  --text-h3: calc(var(--typography-font-size-19) * 1px);
+  --text-h3--line-height: calc(var(--typography-line-height-28) * 1px);
+  --text-h2: calc(var(--typography-font-size-24) * 1px);
+  --text-h2--line-height: calc(var(--typography-line-height-32) * 1px);
+  --text-h1: calc(var(--typography-font-size-34) * 1px);
+  --text-h1--line-height: calc(var(--typography-line-height-44) * 1px);
+  --text-display: calc(var(--typography-font-size-72) * 1px);
+  --text-display--line-height: calc(var(--typography-line-height-80) * 1px);
+}

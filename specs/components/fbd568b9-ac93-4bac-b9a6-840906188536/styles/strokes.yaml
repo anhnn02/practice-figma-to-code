@@ -1,0 +1,262 @@
+- id: stroke-buttons-3287
+  name: Buttons
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#9747ff'
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-background-I899
+  name: Background
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#717bbc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-quaternary
+  variableCollectionName: 1. Color modes
+- id: stroke-line-I899
+  name: Line
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#717bbc'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Foreground/fg-quaternary
+  variableCollectionName: 1. Color modes
+- id: stroke-type-primary-state-default-icon-only-true-3287
+  name: Type=Primary, State=Default, Icon only=True
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-primary-state-loading-icon-only-true-8993
+  name: Type=Primary, State=Loading, Icon only=True
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-primary-state-destructive-icon-only-true-3287
+  name: Type=Primary, State=Destructive, Icon only=True
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-tertiary-state-default-icon-only-true-3287
+  name: Type=Tertiary, State=Default, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#b3b8db'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-primary
+  variableCollectionName: 1. Color modes
+- id: stroke-type-primary-state-disabled-icon-only-true-3287
+  name: Type=Primary, State=Disabled, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-secondary-state-disabled-icon-only-true-3287
+  name: Type=Secondary, State=Disabled, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-disabled-icon-only-true-3287
+  name: Type=Tertiary, State=Disabled, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-loading-icon-only-true-8993
+  name: Type=Tertiary, State=Loading, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#b3b8db'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-primary
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-destructive-icon-only-true-3287
+  name: Type=Tertiary, State=Destructive, Icon only=True
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#fda29b'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-error_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-primary-state-default-icon-only-false-3287
+  name: Type=Primary, State=Default, Icon only=False
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-primary-state-loading-icon-only-false-8993
+  name: Type=Primary, State=Loading, Icon only=False
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-primary-state-destructive-icon-only-false-3287
+  name: Type=Primary, State=Destructive, Icon only=False
+  type: stroke
+  properties:
+    type: GRADIENT_LINEAR
+    gradientStops:
+      - color: '#ffffff'
+        position: 0
+      - color: '#ffffff'
+        position: 1
+    gradientTransform:
+      - - 6.123234262925839e-17
+        - 1
+        - 0
+      - - -1
+        - 6.123234262925839e-17
+        - 1
+    opacity: 1
+    blendMode: NORMAL
+- id: stroke-type-tertiary-state-default-icon-only-false-3287
+  name: Type=Tertiary, State=Default, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#b3b8db'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-primary
+  variableCollectionName: 1. Color modes
+- id: stroke-type-primary-state-disabled-icon-only-false-3287
+  name: Type=Primary, State=Disabled, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-secondary-state-disabled-icon-only-false-3287
+  name: Type=Secondary, State=Disabled, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-disabled-icon-only-false-3287
+  name: Type=Tertiary, State=Disabled, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#d5d9eb'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-disabled_subtle
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-loading-icon-only-false-8993
+  name: Type=Tertiary, State=Loading, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#b3b8db'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-primary
+  variableCollectionName: 1. Color modes
+- id: stroke-type-tertiary-state-destructive-icon-only-false-3287
+  name: Type=Tertiary, State=Destructive, Icon only=False
+  type: stroke
+  properties:
+    type: SOLID
+    color: '#fda29b'
+    opacity: 1
+    blendMode: NORMAL
+  variableTokenName: Colors/Border/border-error_subtle
+  variableCollectionName: 1. Color modes

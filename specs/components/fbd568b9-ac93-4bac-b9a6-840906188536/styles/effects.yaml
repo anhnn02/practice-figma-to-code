@@ -1,0 +1,234 @@
+- id: effect-type-primary-state-default-icon-only-true-3287
+  name: Type=Primary, State=Default, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-loading-icon-only-true-8993
+  name: Type=Primary, State=Loading, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-destructive-icon-only-true-3287
+  name: Type=Primary, State=Destructive, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-default-icon-only-true-3287
+  name: Type=Tertiary, State=Default, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-disabled-icon-only-true-3287
+  name: Type=Primary, State=Disabled, Icon only=True
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-secondary-state-disabled-icon-only-true-3287
+  name: Type=Secondary, State=Disabled, Icon only=True
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-disabled-icon-only-true-3287
+  name: Type=Tertiary, State=Disabled, Icon only=True
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-loading-icon-only-true-8993
+  name: Type=Tertiary, State=Loading, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-destructive-icon-only-true-3287
+  name: Type=Tertiary, State=Destructive, Icon only=True
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-default-icon-only-false-3287
+  name: Type=Primary, State=Default, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-loading-icon-only-false-8993
+  name: Type=Primary, State=Loading, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-destructive-icon-only-false-3287
+  name: Type=Primary, State=Destructive, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-default-icon-only-false-3287
+  name: Type=Tertiary, State=Default, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-primary-state-disabled-icon-only-false-3287
+  name: Type=Primary, State=Disabled, Icon only=False
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-secondary-state-disabled-icon-only-false-3287
+  name: Type=Secondary, State=Disabled, Icon only=False
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-disabled-icon-only-false-3287
+  name: Type=Tertiary, State=Disabled, Icon only=False
+  type: effect
+  properties:
+    type: DROP_SHADOW
+    color: '#0a0d120d'
+    offset:
+      x: 0
+      'y': 1
+    radius: 2
+    blur: null
+    spread: 0
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-loading-icon-only-false-8993
+  name: Type=Tertiary, State=Loading, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL
+- id: effect-type-tertiary-state-destructive-icon-only-false-3287
+  name: Type=Tertiary, State=Destructive, Icon only=False
+  type: effect
+  properties:
+    type: INNER_SHADOW
+    color: '#0a0d122e'
+    offset:
+      x: 0
+      'y': 0
+    radius: 0
+    blur: null
+    spread: 1
+    blendMode: NORMAL

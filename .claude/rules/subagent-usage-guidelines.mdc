@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+Do not invoke or utilize subagents unless explicitly requested. The use of subagents without prior permission is strictly prohibited.

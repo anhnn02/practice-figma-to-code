@@ -1,0 +1,5651 @@
+- id: buttons-3287
+  name: Buttons
+  type: COMPONENT_SET
+  isHidden: false
+  figmaId: '3287:427074'
+  width: 969
+  height: 565
+  x: 113
+  'y': 195
+  topRightRadius: 5
+  bottomRightRadius: 5
+  autoLayout:
+    direction: HORIZONTAL
+    primaryAxisSizingMode: AUTO
+    counterAxisSizingMode: FIXED
+    layoutSizingHorizontal: FIXED
+    layoutSizingVertical: FIXED
+  layoutSizingHorizontal: FIXED
+  layoutSizingVertical: FIXED
+  styleRefs:
+    fills:
+      - '@styles/fills#fill-buttons-3287'
+    strokes:
+      - '@styles/strokes#stroke-buttons-3287'
+  children:
+    - id: type-primary-state-default-icon-only-false-3287
+      name: Type=Primary, State=Default, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427299'
+      width: 146
+      height: 48
+      x: 24
+      'y': 16
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-default-icon-only-false-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-default-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:410053'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_410053.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:278974'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:432941'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:422626'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_422626.svg
+    - id: type-link-color-state-default-icon-only-false-3287
+      name: Type=Link color, State=Default, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427307'
+      width: 87
+      height: 20
+      x: 600
+      'y': 24
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-link-color-state-default-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:532697'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_532697.svg
+        - id: text-3287
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '3287:433309'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-3287'
+            typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:564452'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_564452.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Link color, State=Default, Icon only=False
+
+          ID: 3287:427307
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427307'
+
+          name: Type=Link color, State=Default, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 87
+            height: 20
+          position:
+            x: 600
+            'y': 24
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-xs | 4
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427307
+          children:
+            - id: '3468:532697'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 0
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:532697;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-532697-15152-8928
+            - id: '3287:433309'
+              name: Text
+              type: TEXT
+              size:
+                width: 47
+                height: 20
+              position:
+                x: 20
+                'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              styleRefs:
+                fills:
+                  - fill-3287-433309
+                typography: text-3287-433309
+              text: Action
+            - id: '3468:564452'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 71
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:564452;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-564452-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427307 | Type=Link color, State=Default, Icon only=False |
+          SOLID | #ffffff | - | 1.00 | NORMAL |
+
+          | fill-3287-433309 | Text | SOLID | #1234d1 |
+          Colors/Text/text-brand-secondary | 1.00 | NORMAL |
+
+          | fill-I3468-532697-15152-8928 | Icon | SOLID | #1a45e6 |
+          Colors/Foreground/fg-brand-primary | 1.00 | NORMAL |
+
+          | fill-I3468-564452-15152-8928 | Icon | SOLID | #1a45e6 |
+          Colors/Foreground/fg-brand-primary | 1.00 | NORMAL |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433309 | Text | Plus Jakarta Sans | 15 | 500 | 20 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3468_532697 (16x16) - Direct
+
+          - ic_icon_i3468_532697_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+
+          - ic_icon_placeholder_outline_3468_564452 (16x16) - Direct
+
+          - ic_icon_i3468_564452_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+    - id: type-link-gray-state-default-icon-only-false-3287
+      name: Type=Link gray, State=Default, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427311'
+      width: 87
+      height: 20
+      x: 764
+      'y': 24
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:422234'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_422234.svg
+        - id: text-3287
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '3287:433393'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-3287'
+            typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:523628'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_523628.svg
+    - id: type-secondary-state-default-icon-only-false-3287
+      name: Type=Secondary, State=Default, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427319'
+      width: 146
+      height: 48
+      x: 192
+      'y': 16
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-secondary-state-default-icon-only-false-3287'
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:417303'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_417303.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:280995'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433265'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:418658'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_418658.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Secondary, State=Default, Icon only=False
+
+          ID: 3287:427319
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427319'
+
+          name: Type=Secondary, State=Default, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 146
+            height: 48
+          position:
+            x: 192
+            'y': 16
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427319
+          children:
+            - id: '3468:417303'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:417303;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-417303-15152-8928
+            - id: '6421:280995'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '3287:433265'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-3287-433265
+                    typography: text-3287-433265
+                  text: Action
+            - id: '3468:418658'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 110
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:418658;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-418658-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427319 | Type=Secondary, State=Default, Icon only=False |
+          SOLID | #2f61f3 | Colors/Background/bg-secondary-solid | 1.00 | NORMAL
+          |
+
+          | fill-I3468-417303-15152-8928 | Icon | SOLID | #ffffff |
+          Colors/Foreground/fg-white | 1.00 | NORMAL |
+
+          | fill-I3468-418658-15152-8928 | Icon | SOLID | #ffffff |
+          Colors/Foreground/fg-white | 1.00 | NORMAL |
+
+          | fill-3287-433265 | Text | SOLID | #ffffff | Colors/Text/text-white |
+          1.00 | NORMAL |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433265 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3468_417303 (20x20) - Direct
+
+          - ic_icon_i3468_417303_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+
+          - ic_icon_placeholder_outline_3468_418658 (20x20) - Direct
+
+          - ic_icon_i3468_418658_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+    - id: type-tertiary-state-default-icon-only-false-3287
+      name: Type=Tertiary, State=Default, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427323'
+      width: 146
+      height: 48
+      x: 382
+      'y': 16
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-default-icon-only-false-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-default-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:438983'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_438983.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:279423'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433113'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:449084'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_449084.svg
+    - id: type-primary-state-disabled-icon-only-false-3287
+      name: Type=Primary, State=Disabled, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427327'
+      width: 146
+      height: 48
+      x: 24
+      'y': 75
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-disabled-icon-only-false-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-disabled-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-disabled-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:438415'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_438415.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:279317'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:435163'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:438457'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_438457.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Primary, State=Disabled, Icon only=False
+
+          ID: 3287:427327
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427327'
+
+          name: Type=Primary, State=Disabled, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 146
+            height: 48
+          position:
+            x: 24
+            'y': 75
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427327
+            strokes:
+              - stroke-3287-427327
+          children:
+            - id: '3466:438415'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3466:438415;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3466-438415-15152-8928
+            - id: '6421:279317'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '3287:435163'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-3287-435163
+                    typography: text-3287-435163
+                  text: Action
+            - id: '3466:438457'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 110
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3466:438457;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3466-438457-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427327 | Type=Primary, State=Disabled, Icon only=False |
+          SOLID | #eaecf5 | Colors/Background/bg-disabled | 1.00 | NORMAL |
+
+          | fill-I3466-438415-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-I3466-438457-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-3287-435163 | Text | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427327 | Type=Primary, State=Disabled, Icon only=False |
+          SOLID | #d5d9eb | Colors/Border/border-disabled_subtle | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427327 | Type=Primary, State=Disabled, Icon only=False |
+          DROP_SHADOW | #0a0d120d | 2 | (0, 1) |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-435163 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3466_438415 (20x20) - Direct
+
+          - ic_icon_i3466_438415_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+
+          - ic_icon_placeholder_outline_3466_438457 (20x20) - Direct
+
+          - ic_icon_i3466_438457_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+    - id: type-link-color-state-disabled-icon-only-false-3287
+      name: Type=Link color, State=Disabled, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427335'
+      width: 87
+      height: 20
+      x: 603
+      'y': 75
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:535797'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_535797.svg
+        - id: text-3287
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '3287:433353'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-3287'
+            typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:568328'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_568328.svg
+    - id: type-link-gray-state-disabled-icon-only-false-3287
+      name: Type=Link gray, State=Disabled, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427339'
+      width: 87
+      height: 20
+      x: 764
+      'y': 75
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:423426'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_423426.svg
+        - id: text-3287
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '3287:433425'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-3287'
+            typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:525130'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_525130.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Link gray, State=Disabled, Icon only=False
+
+          ID: 3287:427339
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427339'
+
+          name: Type=Link gray, State=Disabled, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 87
+            height: 20
+          position:
+            x: 764
+            'y': 75
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-xs | 4
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          children:
+            - id: '3468:423426'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 0
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:423426;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-423426-15152-8928
+            - id: '3287:433425'
+              name: Text
+              type: TEXT
+              size:
+                width: 47
+                height: 20
+              position:
+                x: 20
+                'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              styleRefs:
+                fills:
+                  - fill-3287-433425
+                typography: text-3287-433425
+              text: Action
+            - id: '3468:525130'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 71
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:525130;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-525130-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (3)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-433425 | Text | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-I3468-423426-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-I3468-525130-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433425 | Text | Plus Jakarta Sans | 15 | 500 | 20 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3468_423426 (16x16) - Direct
+
+          - ic_icon_i3468_423426_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+
+          - ic_icon_placeholder_outline_3468_525130 (16x16) - Direct
+
+          - ic_icon_i3468_525130_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+    - id: type-secondary-state-disabled-icon-only-false-3287
+      name: Type=Secondary, State=Disabled, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427347'
+      width: 146
+      height: 48
+      x: 192
+      'y': 75
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-secondary-state-disabled-icon-only-false-3287
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-secondary-state-disabled-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-secondary-state-disabled-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:420327'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_420327.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:281299'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433233'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:420337'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_420337.svg
+    - id: type-tertiary-state-disabled-icon-only-false-3287
+      name: Type=Tertiary, State=Disabled, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427351'
+      width: 146
+      height: 48
+      x: 382
+      'y': 75
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-disabled-icon-only-false-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-disabled-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-disabled-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:460120'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_460120.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:279945'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433073'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3466
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3466:460134'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3466_460134.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Tertiary, State=Disabled, Icon only=False
+
+          ID: 3287:427351
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427351'
+
+          name: Type=Tertiary, State=Disabled, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 146
+            height: 48
+          position:
+            x: 382
+            'y': 75
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427351
+            strokes:
+              - stroke-3287-427351
+          children:
+            - id: '3466:460120'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3466:460120;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3466-460120-15152-8928
+            - id: '6421:279945'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '3287:433073'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-3287-433073
+                    typography: text-3287-433073
+                  text: Action
+            - id: '3466:460134'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 110
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3466:460134;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3466-460134-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427351 | Type=Tertiary, State=Disabled, Icon only=False |
+          SOLID | #ffffff | Colors/Background/bg-primary | 1.00 | NORMAL |
+
+          | fill-I3466-460120-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-I3466-460134-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+          | fill-3287-433073 | Text | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427351 | Type=Tertiary, State=Disabled, Icon only=False
+          | SOLID | #d5d9eb | Colors/Border/border-disabled_subtle | 1.00 | N/A
+          |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427351 | Type=Tertiary, State=Disabled, Icon only=False
+          | DROP_SHADOW | #0a0d120d | 2 | (0, 1) |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433073 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3466_460120 (20x20) - Direct
+
+          - ic_icon_i3466_460120_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+
+          - ic_icon_placeholder_outline_3466_460134 (20x20) - Direct
+
+          - ic_icon_i3466_460134_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+    - id: type-primary-state-loading-icon-only-false-8993
+      name: Type=Primary, State=Loading, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:329748'
+      width: 118
+      height: 48
+      x: 24
+      'y': 137
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-loading-icon-only-false-8993'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-loading-icon-only-false-8993
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-false-8993
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-false-8993
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-false-8993
+      children:
+        - id: buttons-button-loading-icon-8993
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8993:394721'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8993_394721.svg
+        - id: text-padding-8993
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '8993:329750'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-8993
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '8993:329751'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-8993'
+                typography: '@styles/typography#text-text-8993'
+    - id: type-link-color-state-loading-icon-only-false-8993
+      name: Type=Link color, State=Loading, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551948'
+      width: 67
+      height: 20
+      x: 606
+      'y': 137
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-link-color-state-loading-icon-only-false-8993
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:552036'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_552036.svg
+        - id: text-8993
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '8993:551950'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-8993'
+            typography: '@styles/typography#text-text-8993'
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Link color, State=Loading, Icon only=False
+
+          ID: 8993:551948
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '8993:551948'
+
+          name: Type=Link color, State=Loading, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 67
+            height: 20
+          position:
+            x: 606
+            'y': 137
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-xs | 4
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-8993-551948
+          children:
+            - id: '8994:552036'
+              name: Buttons/Button loading icon
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 0
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              overrides:
+                - property: Size
+                  value: sm
+                  type: VARIANT
+              children:
+                - id: I8994:552036;8992:329363
+                  name: Background
+                  type: ELLIPSE
+                  size:
+                    width: 14
+                    height: 14
+                  position:
+                    x: 0.800000011920929
+                    'y': 0.800000011920929
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552036-8992-329363
+                  arcData:
+                    startingAngle: 0
+                    endingAngle: 6.283185958862305
+                    innerRadius: 1
+                - id: I8994:552036;8992:329364
+                  name: Line
+                  type: ELLIPSE
+                  size:
+                    width: 14
+                    height: 14
+                  position:
+                    x: 0.800000011920929
+                    'y': 0.800000011920929
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552036-8992-329364
+                  arcData:
+                    startingAngle: 4.71238899230957
+                    endingAngle: 6.2831854820251465
+                    innerRadius: 1
+            - id: '8993:551950'
+              name: Text
+              type: TEXT
+              size:
+                width: 47
+                height: 20
+              position:
+                x: 20
+                'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              styleRefs:
+                fills:
+                  - fill-8993-551950
+                typography: text-8993-551950
+              text: Action
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-8993-551948 | Type=Link color, State=Loading, Icon only=False |
+          SOLID | #ffffff | - | 1.00 | NORMAL |
+
+          | fill-8993-551950 | Text | SOLID | #1234d1 |
+          Colors/Text/text-brand-secondary | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-I8994-552036-8992-329363 | Background | SOLID | #2f61f3 |
+          Colors/Foreground/fg-brand-secondary_alt | 1.00 | N/A |
+
+          | stroke-I8994-552036-8992-329364 | Line | SOLID | #2f61f3 |
+          Colors/Foreground/fg-brand-secondary_alt | 1.00 | N/A |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-8993-551950 | Text | Plus Jakarta Sans | 15 | 500 | 20 | 0 |
+
+
+
+          ---
+
+          ## Icons (3)
+
+          - ic_buttons_button_loading_icon_8994_552036 (16x16) - Direct
+
+          - ic_background_i8994_552036_8992_329363
+          (14.399999618530273x14.399999618530273) - Direct
+
+          - ic_line_i8994_552036_8992_329364
+          (14.399999618530273x14.399999618530273) - Direct
+    - id: type-link-gray-state-loading-icon-only-false-8993
+      name: Type=Link gray, State=Loading, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551838'
+      width: 67
+      height: 20
+      x: 768
+      'y': 137
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:552016'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_552016.svg
+        - id: text-8993
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '8993:551840'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-8993'
+            typography: '@styles/typography#text-text-8993'
+    - id: type-secondary-state-loading-icon-only-false-8993
+      name: Type=Secondary, State=Loading, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551842'
+      width: 118
+      height: 48
+      x: 194
+      'y': 137
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-secondary-state-loading-icon-only-false-8993'
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:551984'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_551984.svg
+        - id: text-padding-8993
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '8993:551844'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-8993
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '8993:551845'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-8993'
+                typography: '@styles/typography#text-text-8993'
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Secondary, State=Loading, Icon only=False
+
+          ID: 8993:551842
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '8993:551842'
+
+          name: Type=Secondary, State=Loading, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 118
+            height: 48
+          position:
+            x: 194
+            'y': 137
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-8993-551842
+          children:
+            - id: '8994:551984'
+              name: Buttons/Button loading icon
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              overrides:
+                - property: Size
+                  value: sm
+                  type: VARIANT
+              children:
+                - id: I8994:551984;8992:329363
+                  name: Background
+                  type: ELLIPSE
+                  size:
+                    width: 18
+                    height: 18
+                  position:
+                    x: 1
+                    'y': 1
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-551984-8992-329363
+                  arcData:
+                    startingAngle: 0
+                    endingAngle: 6.283185958862305
+                    innerRadius: 1
+                - id: I8994:551984;8992:329364
+                  name: Line
+                  type: ELLIPSE
+                  size:
+                    width: 18
+                    height: 18
+                  position:
+                    x: 1
+                    'y': 1
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-551984-8992-329364
+                  arcData:
+                    startingAngle: 4.71238899230957
+                    endingAngle: 6.2831854820251465
+                    innerRadius: 1
+            - id: '8993:551844'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '8993:551845'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-8993-551845
+                    typography: text-8993-551845
+                  text: Action
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-8993-551842 | Type=Secondary, State=Loading, Icon only=False |
+          SOLID | #f8f9fc | Colors/Background/bg-primary_hover | 1.00 | NORMAL |
+
+          | fill-8993-551845 | Text | SOLID | #3e4784 |
+          Colors/Text/text-tertiary | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-I8994-551984-8992-329363 | Background | SOLID | #717bbc |
+          Colors/Foreground/fg-quaternary | 1.00 | N/A |
+
+          | stroke-I8994-551984-8992-329364 | Line | SOLID | #717bbc |
+          Colors/Foreground/fg-quaternary | 1.00 | N/A |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-8993-551845 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (3)
+
+          - ic_buttons_button_loading_icon_8994_551984 (20x20) - Direct
+
+          - ic_background_i8994_551984_8992_329363 (18x18) - Direct
+
+          - ic_line_i8994_551984_8992_329364 (18x18) - Direct
+    - id: type-tertiary-state-loading-icon-only-false-8993
+      name: Type=Tertiary, State=Loading, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551690'
+      width: 118
+      height: 48
+      x: 383
+      'y': 137
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-loading-icon-only-false-8993'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-loading-icon-only-false-8993
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-false-8993
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-false-8993
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-false-8993
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:551976'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_551976.svg
+        - id: text-padding-8993
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '8993:551692'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-8993
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '8993:551693'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-8993'
+                typography: '@styles/typography#text-text-8993'
+    - id: type-primary-state-default-icon-only-true-3287
+      name: Type=Primary, State=Default, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427415'
+      width: 48
+      height: 48
+      x: 33
+      'y': 304
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-default-icon-only-true-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-default-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-primary-state-default-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:597170'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_597170.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Primary, State=Default, Icon only=True
+
+          ID: 3287:427415
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427415'
+
+          name: Type=Primary, State=Default, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 33
+            'y': 304
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427415
+            strokes:
+              - stroke-3287-427415
+          children:
+            - id: '3471:597170'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3471:597170;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 20
+                    height: 20
+                  position:
+                    x: 2
+                    'y': 2
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3471-597170-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427415 | Type=Primary, State=Default, Icon only=True |
+          SOLID | #293056 | Colors/Background/bg-primary-solid | 1.00 | NORMAL |
+
+          | fill-I3471-597170-15152-8928 | Icon | SOLID | #ffffff |
+          Colors/Foreground/fg-white | 1.00 | NORMAL |
+
+
+          ### Gradient Strokes (1)
+
+
+          | ID | Name | Type | Stops | Transform Matrix | Opacity | Stroke
+          Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427415 | Type=Primary, State=Default, Icon only=True |
+          GRADIENT_LINEAR | 2 stops: #ffffff@0% → #ffffff@100% | [[0.00, 1.00,
+          0.00], [-1.00, 0.00, 1.00]] | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427415 | Type=Primary, State=Default, Icon only=True |
+          INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+
+          ---
+
+          ## Icons (2)
+
+          - ic_icon_placeholder_outline_3471_597170 (24x24) - Direct
+
+          - ic_icon_i3471_597170_15152_8928 (20x20) - Direct
+    - id: type-secondary-state-default-icon-only-true-3287
+      name: Type=Secondary, State=Default, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427447'
+      width: 48
+      height: 48
+      x: 95
+      'y': 304
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-secondary-state-default-icon-only-true-3287'
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:599424'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_599424.svg
+    - id: type-tertiary-state-default-icon-only-true-3287
+      name: Type=Tertiary, State=Default, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427455'
+      width: 48
+      height: 48
+      x: 160
+      'y': 304
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-default-icon-only-true-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-default-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-default-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:597738'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_597738.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Tertiary, State=Default, Icon only=True
+
+          ID: 3287:427455
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427455'
+
+          name: Type=Tertiary, State=Default, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 160
+            'y': 304
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427455
+            strokes:
+              - stroke-3287-427455
+          children:
+            - id: '3471:597738'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3471:597738;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 20
+                    height: 20
+                  position:
+                    x: 2
+                    'y': 2
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3471-597738-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427455 | Type=Tertiary, State=Default, Icon only=True |
+          SOLID | #ffffff | Colors/Background/bg-primary | 1.00 | NORMAL |
+
+          | fill-I3471-597738-15152-8928 | Icon | SOLID | #4e5ba6 |
+          Colors/Foreground/fg-tertiary | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427455 | Type=Tertiary, State=Default, Icon only=True |
+          SOLID | #b3b8db | Colors/Border/border-primary | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427455 | Type=Tertiary, State=Default, Icon only=True |
+          INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+
+          ---
+
+          ## Icons (2)
+
+          - ic_icon_placeholder_outline_3471_597738 (24x24) - Direct
+
+          - ic_icon_i3471_597738_15152_8928 (20x20) - Direct
+    - id: type-primary-state-disabled-icon-only-true-3287
+      name: Type=Primary, State=Disabled, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427463'
+      width: 48
+      height: 48
+      x: 33
+      'y': 361
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-disabled-icon-only-true-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-disabled-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-disabled-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:597234'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_597234.svg
+    - id: type-secondary-state-disabled-icon-only-true-3287
+      name: Type=Secondary, State=Disabled, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427495'
+      width: 48
+      height: 48
+      x: 96
+      'y': 361
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-secondary-state-disabled-icon-only-true-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-secondary-state-disabled-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-secondary-state-disabled-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:601908'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_601908.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Secondary, State=Disabled, Icon only=True
+
+          ID: 3287:427495
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427495'
+
+          name: Type=Secondary, State=Disabled, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 96
+            'y': 361
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427495
+            strokes:
+              - stroke-3287-427495
+          children:
+            - id: '3471:601908'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3471:601908;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 20
+                    height: 20
+                  position:
+                    x: 2
+                    'y': 2
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3471-601908-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427495 | Type=Secondary, State=Disabled, Icon only=True |
+          SOLID | #eaecf5 | Colors/Background/bg-disabled | 1.00 | NORMAL |
+
+          | fill-I3471-601908-15152-8928 | Icon | SOLID | #b3b8db |
+          Colors/Foreground/fg-disabled | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427495 | Type=Secondary, State=Disabled, Icon only=True
+          | SOLID | #d5d9eb | Colors/Border/border-disabled_subtle | 1.00 | N/A
+          |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427495 | Type=Secondary, State=Disabled, Icon only=True
+          | DROP_SHADOW | #0a0d120d | 2 | (0, 1) |
+
+
+
+          ---
+
+          ## Icons (2)
+
+          - ic_icon_placeholder_outline_3471_601908 (24x24) - Direct
+
+          - ic_icon_i3471_601908_15152_8928 (20x20) - Direct
+    - id: type-tertiary-state-disabled-icon-only-true-3287
+      name: Type=Tertiary, State=Disabled, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427503'
+      width: 48
+      height: 48
+      x: 160
+      'y': 361
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-disabled-icon-only-true-3287'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-disabled-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-disabled-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3471
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3471:598380'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3471_598380.svg
+    - id: type-primary-state-loading-icon-only-true-8993
+      name: Type=Primary, State=Loading, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:329753'
+      width: 48
+      height: 48
+      x: 33
+      'y': 418
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-primary-state-loading-icon-only-true-8993'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-loading-icon-only-true-8993
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-true-8993
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-true-8993
+          - >-
+            @styles/effects#effect-type-primary-state-loading-icon-only-true-8993
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:552061'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_552061.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Primary, State=Loading, Icon only=True
+
+          ID: 8993:329753
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '8993:329753'
+
+          name: Type=Primary, State=Loading, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 33
+            'y': 418
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-8993-329753
+            strokes:
+              - stroke-8993-329753
+          children:
+            - id: '8994:552061'
+              name: Buttons/Button loading icon
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              overrides:
+                - property: Size
+                  value: sm
+                  type: VARIANT
+              children:
+                - id: I8994:552061;8992:329363
+                  name: Background
+                  type: ELLIPSE
+                  size:
+                    width: 22
+                    height: 22
+                  position:
+                    x: 1.2000000476837158
+                    'y': 1.2000000476837158
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552061-8992-329363
+                  arcData:
+                    startingAngle: 0
+                    endingAngle: 6.283185958862305
+                    innerRadius: 1
+                - id: I8994:552061;8992:329364
+                  name: Line
+                  type: ELLIPSE
+                  size:
+                    width: 22
+                    height: 22
+                  position:
+                    x: 1.2000000476837158
+                    'y': 1.2000000476837158
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552061-8992-329364
+                  arcData:
+                    startingAngle: 4.71238899230957
+                    endingAngle: 6.2831854820251465
+                    innerRadius: 1
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-8993-329753 | Type=Primary, State=Loading, Icon only=True |
+          SOLID | #717bbc | Colors/Foreground/fg-quaternary | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-I8994-552061-8992-329363 | Background | SOLID | #f8faff |
+          Component colors/Components/Buttons/button-primary-icon | 1.00 | N/A |
+
+          | stroke-I8994-552061-8992-329364 | Line | SOLID | #f8faff | Component
+          colors/Components/Buttons/button-primary-icon | 1.00 | N/A |
+
+
+          ### Gradient Strokes (1)
+
+
+          | ID | Name | Type | Stops | Transform Matrix | Opacity | Stroke
+          Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-8993-329753 | Type=Primary, State=Loading, Icon only=True |
+          GRADIENT_LINEAR | 2 stops: #ffffff@0% → #ffffff@100% | [[0.00, 1.00,
+          0.00], [-1.00, 0.00, 1.00]] | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-8993-329753 | Type=Primary, State=Loading, Icon only=True |
+          INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+
+          ---
+
+          ## Icons (3)
+
+          - ic_buttons_button_loading_icon_8994_552061 (24x24) - Direct
+
+          - ic_background_i8994_552061_8992_329363
+          (21.600000381469727x21.600000381469727) - Direct
+
+          - ic_line_i8994_552061_8992_329364
+          (21.600000381469727x21.600000381469727) - Direct
+    - id: type-secondary-state-loading-icon-only-true-8993
+      name: Type=Secondary, State=Loading, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551847'
+      width: 48
+      height: 48
+      x: 96
+      'y': 420
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-secondary-state-loading-icon-only-true-8993'
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:552093'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_552093.svg
+    - id: type-tertiary-state-loading-icon-only-true-8993
+      name: Type=Tertiary, State=Loading, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '8993:551695'
+      width: 48
+      height: 48
+      x: 164
+      'y': 420
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - '@styles/fills#fill-type-tertiary-state-loading-icon-only-true-8993'
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-loading-icon-only-true-8993
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-true-8993
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-true-8993
+          - >-
+            @styles/effects#effect-type-tertiary-state-loading-icon-only-true-8993
+      children:
+        - id: buttons-button-loading-icon-8994
+          name: Buttons/Button loading icon
+          type: INSTANCE
+          isHidden: false
+          figmaId: '8994:552069'
+          componentProperties:
+            Size:
+              value: sm
+              type: VARIANT
+              isOverridden: false
+          overrides:
+            - property: Size
+              value: sm
+              type: VARIANT
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_buttons_button_loading_icon_8994_552069.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Tertiary, State=Loading, Icon only=True
+
+          ID: 8993:551695
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '8993:551695'
+
+          name: Type=Tertiary, State=Loading, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 164
+            'y': 420
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-8993-551695
+            strokes:
+              - stroke-8993-551695
+          children:
+            - id: '8994:552069'
+              name: Buttons/Button loading icon
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              overrides:
+                - property: Size
+                  value: sm
+                  type: VARIANT
+              children:
+                - id: I8994:552069;8992:329363
+                  name: Background
+                  type: ELLIPSE
+                  size:
+                    width: 22
+                    height: 22
+                  position:
+                    x: 1.2000000476837158
+                    'y': 1.2000000476837158
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552069-8992-329363
+                  arcData:
+                    startingAngle: 0
+                    endingAngle: 6.283185958862305
+                    innerRadius: 1
+                - id: I8994:552069;8992:329364
+                  name: Line
+                  type: ELLIPSE
+                  size:
+                    width: 22
+                    height: 22
+                  position:
+                    x: 1.2000000476837158
+                    'y': 1.2000000476837158
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    strokes:
+                      - stroke-I8994-552069-8992-329364
+                  arcData:
+                    startingAngle: 4.71238899230957
+                    endingAngle: 6.2831854820251465
+                    innerRadius: 1
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-8993-551695 | Type=Tertiary, State=Loading, Icon only=True |
+          SOLID | #f8f9fc | Colors/Background/bg-primary_hover | 1.00 | NORMAL |
+
+
+          ### Solid Strokes (3)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-8993-551695 | Type=Tertiary, State=Loading, Icon only=True |
+          SOLID | #b3b8db | Colors/Border/border-primary | 1.00 | N/A |
+
+          | stroke-I8994-552069-8992-329363 | Background | SOLID | #717bbc |
+          Colors/Foreground/fg-quaternary | 1.00 | N/A |
+
+          | stroke-I8994-552069-8992-329364 | Line | SOLID | #717bbc |
+          Colors/Foreground/fg-quaternary | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-8993-551695 | Type=Tertiary, State=Loading, Icon only=True |
+          INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+
+          ---
+
+          ## Icons (3)
+
+          - ic_buttons_button_loading_icon_8994_552069 (24x24) - Direct
+
+          - ic_background_i8994_552069_8992_329363
+          (21.600000381469727x21.600000381469727) - Direct
+
+          - ic_line_i8994_552069_8992_329364
+          (21.600000381469727x21.600000381469727) - Direct
+    - id: type-primary-state-destructive-icon-only-true-3287
+      name: Type=Primary, State=Destructive, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427417'
+      width: 48
+      height: 48
+      x: 33
+      'y': 475
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-primary-state-destructive-icon-only-true-3287
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-destructive-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3473
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3473:601988'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3473_601988.svg
+    - id: type-secondary-state-destructive-icon-only-true-3287
+      name: Type=Secondary, State=Destructive, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427449'
+      width: 48
+      height: 48
+      x: 97
+      'y': 475
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-secondary-state-destructive-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3473
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3473:602124'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3473_602124.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Secondary, State=Destructive, Icon only=True
+
+          ID: 3287:427449
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427449'
+
+          name: Type=Secondary, State=Destructive, Icon only=True
+
+          type: COMPONENT
+
+          size:
+            width: 48
+            height: 48
+          position:
+            x: 97
+            'y': 475
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: 0
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-lg | 12
+              bottom: spacing-lg | 12
+              left: spacing-lg | 12
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427449
+          children:
+            - id: '3473:602124'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 24
+                height: 24
+              position:
+                x: 12
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3473:602124;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 20
+                    height: 20
+                  position:
+                    x: 2
+                    'y': 2
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3473-602124-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (2)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427449 | Type=Secondary, State=Destructive, Icon only=True
+          | SOLID | #fef3f2 | Colors/Background/bg-error | 1.00 | NORMAL |
+
+          | fill-I3473-602124-15152-8928 | Icon | SOLID | #d92d20 |
+          Colors/Foreground/fg-error | 1.00 | NORMAL |
+
+
+
+          ---
+
+          ## Icons (2)
+
+          - ic_icon_placeholder_outline_3473_602124 (24x24) - Direct
+
+          - ic_icon_i3473_602124_15152_8928 (20x20) - Direct
+    - id: type-tertiary-state-destructive-icon-only-true-3287
+      name: Type=Tertiary, State=Destructive, Icon only=True
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427457'
+      width: 48
+      height: 48
+      x: 164
+      'y': 475
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 12
+          bottom: 12
+          left: 12
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-lg
+          bottom: spacing-lg
+          left: spacing-lg
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-tertiary-state-destructive-icon-only-true-3287
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-destructive-icon-only-true-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-true-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-true-3287
+      children:
+        - id: icon-placeholder-outline-3473
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3473:602020'
+          componentProperties: {}
+          width: 24
+          height: 24
+          x: 12
+          'y': 12
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3473_602020.svg
+    - id: type-primary-state-destructive-icon-only-false-3287
+      name: Type=Primary, State=Destructive, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427301'
+      width: 146
+      height: 48
+      x: 21
+      'y': 199
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-primary-state-destructive-icon-only-false-3287
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-primary-state-destructive-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-primary-state-destructive-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:595675'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_595675.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:296607'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433505'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:595799'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_595799.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Primary, State=Destructive, Icon only=False
+
+          ID: 3287:427301
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427301'
+
+          name: Type=Primary, State=Destructive, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 146
+            height: 48
+          position:
+            x: 21
+            'y': 199
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427301
+            strokes:
+              - stroke-3287-427301
+          children:
+            - id: '3468:595675'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:595675;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-595675-15152-8928
+            - id: '6421:296607'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '3287:433505'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-3287-433505
+                    typography: text-3287-433505
+                  text: Action
+            - id: '3468:595799'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 110
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:595799;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-595799-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427301 | Type=Primary, State=Destructive, Icon only=False
+          | SOLID | #d92d20 | Colors/Background/bg-error-solid | 1.00 | NORMAL |
+
+          | fill-I3468-595675-15152-8928 | Icon | SOLID | #ffffff |
+          Colors/Foreground/fg-white | 1.00 | NORMAL |
+
+          | fill-I3468-595799-15152-8928 | Icon | SOLID | #ffffff |
+          Colors/Foreground/fg-white | 1.00 | NORMAL |
+
+          | fill-3287-433505 | Text | SOLID | #ffffff | Colors/Text/text-white |
+          1.00 | NORMAL |
+
+
+          ### Gradient Strokes (1)
+
+
+          | ID | Name | Type | Stops | Transform Matrix | Opacity | Stroke
+          Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427301 | Type=Primary, State=Destructive, Icon
+          only=False | GRADIENT_LINEAR | 2 stops: #ffffff@0% → #ffffff@100% |
+          [[0.00, 1.00, 0.00], [-1.00, 0.00, 1.00]] | 1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427301 | Type=Primary, State=Destructive, Icon
+          only=False | INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433505 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3468_595675 (20x20) - Direct
+
+          - ic_icon_i3468_595675_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+
+          - ic_icon_placeholder_outline_3468_595799 (20x20) - Direct
+
+          - ic_icon_i3468_595799_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+    - id: type-link-color-state-destructive-icon-only-false-3287
+      name: Type=Link color, State=Destructive, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427313'
+      width: 87
+      height: 20
+      x: 600
+      'y': 199
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:596243'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_596243.svg
+        - id: text-3287
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '3287:433969'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-3287'
+            typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3470
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3470:596577'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3470_596577.svg
+    - id: type-link-gray-state-destructive-icon-only-false-1450
+      name: Type=Link gray, State=Destructive, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '14508:18759'
+      width: 87
+      height: 20
+      x: 761
+      'y': 199
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 4
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-xs
+        paddingTokens:
+          top: spacing-none
+          right: spacing-none
+          bottom: spacing-none
+          left: spacing-none
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      children:
+        - id: icon-placeholder-outline-1450
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '14508:18760'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 0
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_14508_18760.svg
+        - id: text-1450
+          name: Text
+          type: TEXT
+          isHidden: false
+          figmaId: '14508:18761'
+          width: 47
+          height: 20
+          x: 20
+          'y': 0
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          text: Action
+          styleRefs:
+            fills:
+              - '@styles/fills#fill-text-1450'
+            typography: '@styles/typography#text-text-1450'
+        - id: icon-placeholder-outline-1450
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '14508:18762'
+          componentProperties: {}
+          width: 16
+          height: 16
+          x: 71
+          'y': 2
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_14508_18762.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Link gray, State=Destructive, Icon only=False
+
+          ID: 14508:18759
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '14508:18759'
+
+          name: Type=Link gray, State=Destructive, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 87
+            height: 20
+          position:
+            x: 761
+            'y': 199
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-xs | 4
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          children:
+            - id: '14508:18760'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 0
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I14508:18760;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I14508-18760-15152-8928
+            - id: '14508:18761'
+              name: Text
+              type: TEXT
+              size:
+                width: 47
+                height: 20
+              position:
+                x: 20
+                'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              styleRefs:
+                fills:
+                  - fill-14508-18761
+                typography: text-14508-18761
+              text: Action
+            - id: '14508:18762'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 16
+                height: 16
+              position:
+                x: 71
+                'y': 2
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I14508:18762;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 13
+                    height: 13
+                  position:
+                    x: 1.3333333730697632
+                    'y': 1.3333333730697632
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I14508-18762-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (3)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-14508-18761 | Text | SOLID | #d92d20 | Colors/Text/text-error |
+          1.00 | NORMAL |
+
+          | fill-I14508-18760-15152-8928 | Icon | SOLID | #d92d20 |
+          Colors/Foreground/fg-error | 1.00 | NORMAL |
+
+          | fill-I14508-18762-15152-8928 | Icon | SOLID | #d92d20 |
+          Colors/Foreground/fg-error | 1.00 | NORMAL |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-14508-18761 | Text | Plus Jakarta Sans | 15 | 500 | 20 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_14508_18760 (16x16) - Direct
+
+          - ic_icon_i14508_18760_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+
+          - ic_icon_placeholder_outline_14508_18762 (16x16) - Direct
+
+          - ic_icon_i14508_18762_15152_8928
+          (13.333333015441895x13.333333015441895) - Direct
+    - id: type-secondary-state-destructive-icon-only-false-3287
+      name: Type=Secondary, State=Destructive, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427321'
+      width: 185
+      height: 48
+      x: 194
+      'y': 199
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-secondary-state-destructive-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:596017'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_596017.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:296615'
+          width: 97
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433833'
+              width: 93
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Button CTA
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3470
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3470:596459'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 149
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3470_596459.svg
+    - id: type-tertiary-state-destructive-icon-only-false-3287
+      name: Type=Tertiary, State=Destructive, Icon only=False
+      type: COMPONENT
+      isHidden: false
+      figmaId: '3287:427325'
+      width: 146
+      height: 48
+      x: 391
+      'y': 199
+      cornerRadius: 12
+      cornerRadiusToken: radius-xl
+      autoLayout:
+        direction: HORIZONTAL
+        spacing: 8
+        primaryAxisAlignItems: CENTER
+        counterAxisAlignItems: CENTER
+        padding:
+          top: 12
+          right: 16
+          bottom: 12
+          left: 16
+        primaryAxisSizingMode: AUTO
+        counterAxisSizingMode: AUTO
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        spacingToken: spacing-md
+        paddingTokens:
+          top: spacing-lg
+          right: spacing-xl
+          bottom: spacing-lg
+          left: spacing-xl
+      layoutSizingHorizontal: HUG
+      layoutSizingVertical: HUG
+      styleRefs:
+        fills:
+          - >-
+            @styles/fills#fill-type-tertiary-state-destructive-icon-only-false-3287
+        strokes:
+          - >-
+            @styles/strokes#stroke-type-tertiary-state-destructive-icon-only-false-3287
+        effects:
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-false-3287
+          - >-
+            @styles/effects#effect-type-tertiary-state-destructive-icon-only-false-3287
+      children:
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:595947'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 16
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_595947.svg
+        - id: text-padding-6421
+          name: Text padding
+          type: FRAME
+          isHidden: false
+          figmaId: '6421:296611'
+          width: 58
+          height: 24
+          x: 44
+          'y': 12
+          autoLayout:
+            direction: HORIZONTAL
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: 0
+              right: 2
+              bottom: 0
+              left: 2
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+            paddingTokens:
+              right: spacing-xxs
+              left: spacing-xxs
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          children:
+            - id: text-3287
+              name: Text
+              type: TEXT
+              isHidden: false
+              figmaId: '3287:433673'
+              width: 54
+              height: 24
+              x: 2
+              'y': 0
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              text: Action
+              styleRefs:
+                fills:
+                  - '@styles/fills#fill-text-3287'
+                typography: '@styles/typography#text-text-3287'
+        - id: icon-placeholder-outline-3468
+          name: icon_placeholder_outline
+          type: INSTANCE
+          isHidden: false
+          figmaId: '3468:596403'
+          componentProperties: {}
+          width: 20
+          height: 20
+          x: 110
+          'y': 14
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          filePath: icons/ic_icon_placeholder_outline_3468_596403.svg
+      metadata:
+        originalSpecs: >
+          ================================================================================
+
+          COMPONENT: Type=Tertiary, State=Destructive, Icon only=False
+
+          ID: 3287:427325
+
+          Type: COMPONENT
+
+          ================================================================================
+
+
+          ```yaml
+
+          id: '3287:427325'
+
+          name: Type=Tertiary, State=Destructive, Icon only=False
+
+          type: COMPONENT
+
+          size:
+            width: 146
+            height: 48
+          position:
+            x: 391
+            'y': 199
+          cornerRadius: 12
+
+          cornerRadiusToken: radius-xl
+
+          autoLayout:
+            direction: HORIZONTAL
+            spacing: spacing-md | 8
+            primaryAxisAlignItems: CENTER
+            counterAxisAlignItems: CENTER
+            padding:
+              top: spacing-lg | 12
+              right: spacing-xl | 16
+              bottom: spacing-lg | 12
+              left: spacing-xl | 16
+            primaryAxisSizingMode: AUTO
+            counterAxisSizingMode: AUTO
+            layoutSizingHorizontal: HUG
+            layoutSizingVertical: HUG
+          layoutSizingHorizontal: HUG
+
+          layoutSizingVertical: HUG
+
+          styleRefs:
+            fills:
+              - fill-3287-427325
+            strokes:
+              - stroke-3287-427325
+          children:
+            - id: '3468:595947'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 16
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:595947;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-595947-15152-8928
+            - id: '6421:296611'
+              name: Text padding
+              type: FRAME
+              size:
+                width: 58
+                height: 24
+              position:
+                x: 44
+                'y': 12
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: CENTER
+                counterAxisAlignItems: CENTER
+                padding:
+                  top: 0
+                  right: spacing-xxs | 2
+                  bottom: 0
+                  left: spacing-xxs | 2
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: AUTO
+                layoutSizingHorizontal: HUG
+                layoutSizingVertical: HUG
+              layoutSizingHorizontal: HUG
+              layoutSizingVertical: HUG
+              children:
+                - id: '3287:433673'
+                  name: Text
+                  type: TEXT
+                  size:
+                    width: 54
+                    height: 24
+                  position:
+                    x: 2
+                    'y': 0
+                  layoutSizingHorizontal: HUG
+                  layoutSizingVertical: HUG
+                  styleRefs:
+                    fills:
+                      - fill-3287-433673
+                    typography: text-3287-433673
+                  text: Action
+            - id: '3468:596403'
+              name: icon_placeholder_outline
+              type: INSTANCE
+              size:
+                width: 20
+                height: 20
+              position:
+                x: 110
+                'y': 14
+              autoLayout:
+                direction: HORIZONTAL
+                spacing: 0
+                primaryAxisAlignItems: MIN
+                counterAxisAlignItems: MIN
+                primaryAxisSizingMode: AUTO
+                counterAxisSizingMode: FIXED
+                layoutSizingHorizontal: FIXED
+                layoutSizingVertical: FIXED
+              layoutSizingHorizontal: FIXED
+              layoutSizingVertical: FIXED
+              children:
+                - id: I3468:596403;15152:8928
+                  name: Icon
+                  type: VECTOR
+                  size:
+                    width: 17
+                    height: 17
+                  position:
+                    x: 1.6666666269302368
+                    'y': 1.6666666269302368
+                  layoutSizingHorizontal: FIXED
+                  layoutSizingVertical: FIXED
+                  styleRefs:
+                    fills:
+                      - fill-I3468-596403-15152-8928
+
+          ```
+
+
+          ---
+
+          ## Style Definitions
+
+
+          ### Solid Fills (4)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Blend Mode |
+
+          |---|---|---|---|---|---|---|
+
+          | fill-3287-427325 | Type=Tertiary, State=Destructive, Icon only=False
+          | SOLID | #ffffff | Colors/Background/bg-primary | 1.00 | NORMAL |
+
+          | fill-I3468-595947-15152-8928 | Icon | SOLID | #d92d20 |
+          Colors/Foreground/fg-error | 1.00 | NORMAL |
+
+          | fill-I3468-596403-15152-8928 | Icon | SOLID | #d92d20 |
+          Colors/Foreground/fg-error | 1.00 | NORMAL |
+
+          | fill-3287-433673 | Text | SOLID | #d92d20 | Colors/Text/text-error |
+          1.00 | NORMAL |
+
+
+          ### Solid Strokes (1)
+
+
+          | ID | Name | Type | Color | Token | Opacity | Stroke Weight |
+
+          |---|---|---|---|---|---|---|
+
+          | stroke-3287-427325 | Type=Tertiary, State=Destructive, Icon
+          only=False | SOLID | #fda29b | Colors/Border/border-error_subtle |
+          1.00 | N/A |
+
+
+          ### Effects (1)
+
+
+          | ID | Name | Effect Type | Color | Blur | Offset |
+
+          |---|---|---|---|---|---|
+
+          | effect-3287-427325 | Type=Tertiary, State=Destructive, Icon
+          only=False | INNER_SHADOW | #0a0d122e | 0 | (0, 0) |
+
+
+          ### Typography (1)
+
+
+          | ID | Name | Font Family | Size | Weight | Line Height | Letter
+          Spacing |
+
+          |---|---|---|---|---|---|---|
+
+          | text-3287-433673 | Text | Plus Jakarta Sans | 17 | 600 | 24 | 0 |
+
+
+
+          ---
+
+          ## Icons (4)
+
+          - ic_icon_placeholder_outline_3468_595947 (20x20) - Direct
+
+          - ic_icon_i3468_595947_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
+
+          - ic_icon_placeholder_outline_3468_596403 (20x20) - Direct
+
+          - ic_icon_i3468_596403_15152_8928
+          (16.66666603088379x16.66666603088379) - Direct
